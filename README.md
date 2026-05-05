@@ -1,0 +1,2 @@
+# cascaffold
+Curses Application Scaffold
